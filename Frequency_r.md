@@ -1,2 +1,2 @@
-
+![](https://github.com/spyroy/sw_systems_hw4/blob/master/img/b151a7d3-500d-416a-be94-86400980ca3d.jpg)
 frequency_r function - gets a sentence from the user and returns the words in the sentence in reverse lexicographical order and how many times a word occurs. for example for "he, cat, dog cat, he" the function will return - he 2, dog 1 cat 2.
